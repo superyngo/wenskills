@@ -6,13 +6,13 @@ description: Use when the user wants to save a session insight (project decision
 # wenswiki-notes
 
 Operates on exactly one vault: `~/repos/wenswiki/wenswiki`, governed by
-`~/repos/wenswiki/CLAUDE.md`. Read that file's §1–§7 before any write — it is the
+`~/repos/wenswiki/AGENTS.md`. Read that file's §1–§7 before any write — it is the
 authority, not this skill. This skill body explains *how* to act inside those rules; it
 never overrides them.
 
 **Never act automatically.** Every branch below runs only because the user asked, in
 this turn, for this specific thing. Do not propose "let me also record session summaries
-going forward" — that is exactly what `CLAUDE.md` §7 forbids.
+going forward" — that is exactly what `AGENTS.md` §7 forbids.
 
 ## Dispatch
 
@@ -30,10 +30,10 @@ throwaway scratch, or a real note under its project/topic.
 ## Branch 1: Quick capture
 
 Target: `~/repos/wenswiki/wenswiki/inbox/`. This is the vault's designated low-ceremony
-zone — `CLAUDE.md` §4 exempts it from every frontmatter/tag/format rule.
+zone — `AGENTS.md` §4 exempts it from every frontmatter/tag/format rule.
 
 1. If the user names an existing inbox file to append to, append to it. Otherwise create
-   a new file: `inbox/<kebab-case-topic>.md` (no date prefix — `CLAUDE.md` file-naming
+   a new file: `inbox/<kebab-case-topic>.md` (no date prefix — `AGENTS.md` file-naming
    rule applies vault-wide, inbox included).
 2. Write the content as-is: no frontmatter, no `<ai-suggestion>` wrapping, no tag
    assignment. Plain prose or a bullet list is fine.
@@ -55,7 +55,7 @@ without completing all five steps in order; step 4 is a hard stop.
    existing note on the same concept, matched on that note's `title:` and `aliases:`
    frontmatter — not a loose substring match. Never search the whole vault; if you can't
    tell which subtree is likely, ask the user which folder/project this belongs to.
-2. **Read the schema live.** Read `~/repos/wenswiki/CLAUDE.md` §4 (for the current tag
+2. **Read the schema live.** Read `~/repos/wenswiki/AGENTS.md` §4 (for the current tag
    root table) and `~/repos/wenswiki/wenswiki/templates/<type>.md` (for the frontmatter
    fields and section headings of that note type) in this turn. Never reuse a
    previously-memorized copy of either — the table changes over time.
@@ -67,12 +67,12 @@ without completing all five steps in order; step 4 is a hard stop.
      live §4 root table, `aliases`), body content wrapped in `<ai-suggestion>` following
      that template's section structure.
 4. **Stop. Show the full draft verbatim in chat and wait for the user to confirm, edit,
-   or cancel.** Do this even if the request sounded final ("just save it") — `CLAUDE.md`
+   or cancel.** Do this even if the request sounded final ("just save it") — `AGENTS.md`
    §1/§2 make the agent a maintainer, not an author, and the user's explicit choice for
    this skill was "always draft, then confirm" with no fast-path exception.
 5. **On confirmation only:**
    - Single file created/edited → write it directly; the resulting git diff is the
-     review trail (`CLAUDE.md` §2).
+     review trail (`AGENTS.md` §2).
    - Multiple files in one request → back up every pre-edit file first (copy aside, e.g.
      to `/tmp/wenswiki-backup-<timestamp>/`), then write, then tell the user where the
      backup is — mirrors the pattern already used for batch edits in `CHANGELOG.md`.
@@ -84,21 +84,21 @@ Edge cases:
   forcing a mismatched type.
 - **No tag in the live §4 table fits:** propose the closest existing root/leaf and name
   the mismatch explicitly. Minting a new tag root is a vault-governance decision for the
-  user (`CLAUDE.md` §4/§6), never something this skill decides on its own.
+  user (`AGENTS.md` §4/§6), never something this skill decides on its own.
 
 ## Branch 3: Query / synthesis
 
 Read-only. Never writes to the vault — `<ai-suggestion>` wrapping does not apply here,
 because nothing is being written into a note.
 
-1. **Infer a scope before searching.** Check `~/repos/wenswiki/CLAUDE.md` §4's live tag
+1. **Infer a scope before searching.** Check `~/repos/wenswiki/AGENTS.md` §4's live tag
    table for a root/leaf matching the topic, and/or an obviously relevant folder (e.g. an
    AWS question implies `notes/`, `reference/`, filtered toward `cs/aws/*`-tagged files).
    Search only that inferred scope with `grep`/`glob` against the filesystem directly —
-   never the Obsidian plugin API (`CLAUDE.md` §3), and never every file in the vault.
+   never the Obsidian plugin API (`AGENTS.md` §3), and never every file in the vault.
 2. **If no scope can be inferred** (the request is genuinely vault-wide, e.g.
    "summarize everything I know"), stop and ask which subtree or tag to search —
-   `CLAUDE.md` §3 requires an explicit scope for every search.
+   `AGENTS.md` §3 requires an explicit scope for every search.
 3. **Answer in chat**, synthesized across whatever matched, citing the source file path
    for every claim (e.g. "per `notes/aws-vpc-networking.md`: ..."). Do not paraphrase a
    single file's content down to nothing — if the user wants the original wording, quote

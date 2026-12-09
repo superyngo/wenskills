@@ -1,12 +1,12 @@
 # Vault rules checklist (wenswiki-notes)
 
 Quick self-check before any write. This is a pointer, not a replacement for reading the
-live `~/repos/wenswiki/CLAUDE.md` — that file is the authority and can change; this list
+live `~/repos/wenswiki/AGENTS.md` — that file is the authority and can change; this list
 exists so a mid-task agent can sanity-check itself without re-reading all seven sections.
 
 - [ ] Did I search before drafting a new structured note? (one-concept-per-file — a
       duplicate is a defect)
-- [ ] Did I read `CLAUDE.md` §4 and the matching `templates/<type>.md` *this turn*,
+- [ ] Did I read `AGENTS.md` §4 and the matching `templates/<type>.md` *this turn*,
       rather than reuse a remembered copy?
 - [ ] Are all my proposed tags from the *current* live root table, not invented?
 - [ ] Is my proposed file inside one of the ten existing top-level folders — no new

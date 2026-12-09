@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### 2026-12-09 — docs: instruction file is AGENTS.md
+
+- Agent instruction file is `AGENTS.md`; `CLAUDE.md` is the single line `@AGENTS.md` (repo-guides `docs.instruction-file`, wensdev T11).
+- `wenswiki-notes` reads the vault rules from `~/repos/wenswiki/AGENTS.md`, which wenswiki moved to the same day.
+
 ### 2026-11-20 — chore: sweep docs/tmp scratch
 
 - Archived stale `docs/tmp/` scratch (the superseded `using-wens-superpowers` spec-review pair
