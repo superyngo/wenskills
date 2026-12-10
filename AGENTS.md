@@ -1,16 +1,27 @@
-# AGENTS.md
+<!-- repo-guides template instructions v6 @4.0.0 -->
+# AGENTS — wenskills
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 4.0.0, Profile: dev.
+Follow the conduct of that profile (`repo-guides` skill, references/profiles/dev.md).
+User-level instructions win a contradiction with this file, except for `conduct.no-destroy`,
+`conduct.no-secrets`, `conduct.backup-outside-git`, and `ops.remote-gate`: there the stricter applies.
 
-A collection of AI assistant skills for Claude and GitHub Copilot CLI. Documentation starts at
-[`CONTEXT.md`](CONTEXT.md); skill layout and the skill list are in
-[`docs/reference/skill-layout.md`](docs/reference/skill-layout.md).
+## Pinned MUST rules
 
-## Conventions
+- `conduct.record-now` — write findings, decisions, follow-ups to their file in the same turn.
+- `conduct.align-done` — state facts, unknowns, what done looks like and how it is checked; confirm understanding before execution (pure questions exempt).
+- `conduct.approve-change` — every change waits for explicit approval, except kinds listed under `## Authorized without asking`; an approved plan covers only its listed steps.
+- `conduct.scratch-not-evidence` — committed docs never cite gitignored scratch.
+- `conduct.no-destroy` — no permanent deletion unless the owner names it; trash or archive.
+- `conduct.verify-real` — claim done only after checking the real result, not an exit code.
+- `conduct.no-secrets` — no secret written or printed; never guess one; ask the owner.
+- `conduct.backup-outside-git` — back up anything git does not track before changing it.
+- `conduct.task-commit` — each task ends with its changelog entry, docs, and one commit before the next.
+- `conduct.service-inbox` — if the repo has or reads a service inbox, triage it at session start, before other work.
+- `dev.plan-before-code` — before writing code, present the plan (files, approach, checks) and wait for approval.
+- `dev.bugfix-report` — a bug fix starts with a diagnosis report that ends the turn and waits for approval; no fix is exempt.
 
-- **Python scripts**: Standard library only. Invoked via `Bash` tool as `python3 scripts/<script>.py`.
-- **Docs**: follow the repo-docs layout in `CONTEXT.md` — specs in `docs/spec/`, plans in
-  `docs/plan/` (`YYYY-MM-DD-<kebab-title>.md`, a spec and its plan share the title, `Status:` on
-  line 2, row in the folder `README.md`); open work in `docs/plan/BACKLOG.md`.
-- **Scratch**: `docs/tmp/<agent>-scratch/YYYY-MM-DD-<slug>/`, gitignored by `docs/tmp/*-scratch/`.
-- **Changelog**: every change gets an entry under `## [Unreleased]` → `### YYYY-MM-DD`.
+## This repo
+
+- Skill layout, the skill list and the Python helper-script convention: [skill-layout.md](docs/reference/skill-layout.md).
+- Overrides: docs.language — `skills/yt-channel-dl/SKILL.md` stays in Chinese ([ADR 0001](docs/adr/0001-yt-channel-dl-skill-stays-in-chinese.md)).
