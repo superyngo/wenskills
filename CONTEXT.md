@@ -4,7 +4,7 @@ Entry point for all documentation. Root-level files (`README.md`, `CHANGELOG.md`
 stay here; everything else lives under `docs/`, except the docs a skill loads at run time, which
 stay inside that skill ([ADR 0002](docs/adr/0002-skill-local-docs-stay-in-the-skill.md)).
 
-Guide: repo-guides 4.0.0
+Guide: repo-guides 4.1.0
 Profile: dev
 
 | Folder | Holds | Canonical? | Lifecycle |
@@ -17,7 +17,7 @@ Profile: dev
 | [`docs/debug/`](docs/debug/README.md) | Handoff notes from investigations, with repro scripts | No — historical | Frozen once resolved; only `Status:` changes |
 | [`docs/audit/`](docs/audit/README.md) | Point-in-time sweeps for bugs, dead code, inconsistency, plus assessment / verification runs | No — historical | Frozen once findings are addressed; only `Status:` changes |
 | [`docs/memo/`](docs/memo/README.md) | The human's notes: ideas still forming, loose thinking, background | No — not evidence of behavior | Free-form; edited by people, by agents only on request |
-| `docs/tmp/` | Scratch; `<agent>-scratch/` is gitignored | No | Swept periodically: promoted, archived to `tmp/archive/YYYY-MM.tar.gz`, or trashed |
+| `docs/tmp/` | Scratch; `<agent>-scratch/` is gitignored | No | Swept at the first session of each month (no releases): promoted, archived to `tmp/archive/YYYY-MM.tar.gz`, or trashed |
 
 Skill-local docs: `skills/wens-tutor/CONTEXT.md` (the skill's domain glossary) and
 [`skills/wens-tutor/docs/adr/`](skills/wens-tutor/docs/adr/README.md).

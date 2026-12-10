@@ -1,4 +1,4 @@
-<!-- repo-guides template instructions v6 @4.0.0 -->
+<!-- repo-guides template instructions v6 @4.1.0 -->
 # AGENTS — wenskills
 
 Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 4.0.0, Profile: dev.
