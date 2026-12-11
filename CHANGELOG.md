@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### 2026-12-11 — docs: re-pin to repo-guides 5.0.0
+
+- docs: re-pin to repo-guides 5.0.0 (instructions v7; 5.0.0 changes only the work profile): CONTEXT gains `VCS: git`. Skipped instructions v7 hunks: H1 (work MUST rules in the precedence line), H2/H3 (`VCS: none` readings)
+
 ### 2026-12-10 — docs: adopt repo-guides 4.0.0
 
 - docs: adopt repo-guides 4.0.0, replacing the frozen repo-docs: `CONTEXT.md` gets `Guide: repo-guides 4.0.0`; `AGENTS.md` is the v6 index pinning the conduct and dev MUST rules — its docs-layout, scratch and changelog lines are dropped as covered by the pins and `docs.folder-set`, `docs.filename-lifecycle`, `docs.status-line`, `docs.index-in-progress`, `docs.backlog`, `docs.tmp`, `docs.changelog`; the skill-layout pointer stays as a `## This repo` line linking [skill-layout.md](docs/reference/skill-layout.md), which already held the standard-library-only Python convention; the Chinese `yt-channel-dl` skill is declared as `Overrides: docs.language` citing [ADR 0001](docs/adr/0001-yt-channel-dl-skill-stays-in-chinese.md); no new ADR; `CLAUDE.md` is `@AGENTS.md`.
