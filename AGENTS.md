@@ -1,7 +1,7 @@
-<!-- repo-guides template instructions v8 @5.4.0 -->
+<!-- repo-guides template instructions v9 @5.6.1 -->
 # AGENTS — wenskills
 
-Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 5.4.0, Profile: dev.
+Start at [CONTEXT.md](CONTEXT.md). Guide: repo-guides 5.6.1, Profile: dev.
 Follow the conduct of that profile (`repo-guides` skill, references/profiles/dev.md).
 User-level instructions win a contradiction with this file, except for `conduct.no-destroy`,
 `conduct.no-secrets`, `conduct.backup-outside-git`, and `ops.remote-gate`: there the stricter applies.
@@ -23,5 +23,6 @@ User-level instructions win a contradiction with this file, except for `conduct.
 
 ## This repo
 
+- Host or cross-repo facts this repo lacks: `~/.config/repo-guides/index.md`, if it exists (`docs.host-index`).
 - Skill layout, the skill list and the Python helper-script convention: [skill-layout.md](docs/reference/skill-layout.md).
 - Overrides: docs.language — `skills/yt-channel-dl/SKILL.md` stays in Chinese ([ADR 0001](docs/adr/0001-yt-channel-dl-skill-stays-in-chinese.md)).
