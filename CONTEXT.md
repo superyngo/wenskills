@@ -26,7 +26,7 @@ Skill-local docs: `skills/wens-tutor/CONTEXT.md` (the skill's domain glossary) a
 ## Reading order
 
 1. [`docs/reference/glossary.md`](docs/reference/glossary.md) — the vocabulary every other file uses.
-2. [`docs/reference/README.md`](docs/reference/README.md) — the reference map; [`skill-layout.md`](docs/reference/skill-layout.md) lists every skill.
+2. [`docs/reference/README.md`](docs/reference/README.md) — the reference map; [skill-layout.md](docs/reference/skill-layout.md) lists every skill.
 3. [`docs/adr/README.md`](docs/adr/README.md) — why the shape is what it is.
 4. `CHANGELOG.md` — what changed recently.
 5. [`docs/plan/BACKLOG.md`](docs/plan/BACKLOG.md) — what is still open.
