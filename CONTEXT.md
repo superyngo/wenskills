@@ -4,7 +4,7 @@ Entry point for all documentation. Root-level files (`README.md`, `CHANGELOG.md`
 stay here; everything else lives under `docs/`, except the docs a skill loads at run time, which
 stay inside that skill ([ADR 0002](docs/adr/0002-skill-local-docs-stay-in-the-skill.md)).
 
-Guide: repo-guides 5.11.0
+Guide: repo-guides 5.13.0
 Profile: dev
 VCS: git
 
